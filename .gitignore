@@ -1,0 +1,17 @@
+# Extensiones del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Logs y bases de datos temporales
+*.log
+npm-debug.log*
+
+# Docker
+.docker/
+# Si usas archivos de variables de entorno específicos (seguridad)
+.env
+
+# IDEs y Editores (VS Code, IntelliJ, etc)
+.vscode/
+.idea/
+*.swp
